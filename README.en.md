@@ -54,7 +54,7 @@ The candidate framing is a topic-selection judgement based on public visibility,
 
 ## Repository Structure
 
-- README.md: Chinese abstract (this English counterpart).
+- README.md: Chinese abstract.
 - README.en.md: English abstract aligned section by section with the Chinese README.
 - lakefile.toml: Lean 4 project configuration; default target and library named NobelDaily.
 - lean-toolchain: toolchain version leanprover/lean4:v4.37.0-rc1.
